@@ -1,0 +1,33 @@
+﻿@model List<ProductVm>
+
+<h2>Product Search</h2>
+
+<form method="get" class="row mb-3">
+    <div class="col">
+        <input name="search" class="form-control" placeholder="Search..." />
+    </div>
+    <div class="col">
+        <input name="minPrice" type="number" class="form-control" placeholder="Min price" />
+    </div>
+    <div class="col">
+        <input name="maxPrice" type="number" class="form-control" placeholder="Max price" />
+    </div>
+    <div class="col">
+        <button class="btn btn-primary">Search</button>
+    </div>
+</form>
+
+<div class="row">
+    @foreach (var p in Model)
+    {
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5>@p.Name</h5>
+                    <p>@p.Category</p>
+                    <strong>$@p.Price</strong>
+                </div>
+            </div>
+        </div>
+    }
+</div>
