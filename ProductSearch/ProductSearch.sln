@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductSearchAPI", "ProductSearchAPI.csproj", "{1305A45D-307D-41CD-9DEC-2CAA55C61FB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductSearchMVC", "..\ProductSearchMVC\ProductSearchMVC.csproj", "{382CAA92-10BC-4071-9010-0BD89B1A8064}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1305A45D-307D-41CD-9DEC-2CAA55C61FB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1305A45D-307D-41CD-9DEC-2CAA55C61FB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1305A45D-307D-41CD-9DEC-2CAA55C61FB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1305A45D-307D-41CD-9DEC-2CAA55C61FB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{382CAA92-10BC-4071-9010-0BD89B1A8064}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{382CAA92-10BC-4071-9010-0BD89B1A8064}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{382CAA92-10BC-4071-9010-0BD89B1A8064}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{382CAA92-10BC-4071-9010-0BD89B1A8064}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
